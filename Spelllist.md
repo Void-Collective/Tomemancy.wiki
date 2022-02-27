@@ -65,11 +65,35 @@
 |Necro Bolt|Necromancy|Advanced|52|Yes|Yes|Yes|
 |Piercing Water|Hydromancy|Apprentice|26|Yes|Yes|Yes|
 |Poison Field|Ecomancy|Apprentice|37|Yes|Yes|Yes|
-|Power Sacrifice|Mystomancy|Acolyte|42|Yes|Yes|Yes|
-
-
-
-
+|Power Sacrifice|Mystomancy|Acolyte|42|Yes|No|Yes|
+|Resistance|Mystomancy|Basic|10|Yes|Yes|Yes|
+|Ring of Fire|Pyromancy|Apprentice|22|Yes|Yes|Yes|
+|Sand Blast|Ecomancy|Apprentice|19|Yes|Yes|Yes|
+|Skeleton Legion|Necromancy|29|Apprentice|Yes|Yes|Yes|
+|Slime Ball|Ecomancy|Apprentice|21|Yes|Yes|Yes|
+|Slowing Hex|Fulmamancy|Acolyte|34|Yes|Yes|Yes|
+|Snow Golem Rampage|Hydromancy|Acolyte|33|Yes|Yes|Yes|
+|Stalactite Fall|Ecomancy|Apprentice|29|Yes|Yes|Yes|
+|Summon Spiders|Ecomancy|Apprentice|19|Yes|Yes|Yes|
+|Summon Skeletal Horse|Necromancy|Apprentice|28|Yes|Yes|Yes|
+|Summon Skeleton|Necromancy|Basic|14|Yes|Yes|Yes|
+|Summon Snow Golem|Hydromancy|Apprentice|17|Yes|Yes|Yes|
+|Summon Zombie|Necromancy|Basic|14|Yes|Yes|Yes|
+|Teleport|Mystomancy|Acolyte|35|Yes|Yes|Yes|
+|Time Backward|Mystomancy|Acolyte|32|Yes|No|Yes|
+|Time Forward|Mystomancy|Acolyte|32|Yes|No|Yes|
+|Toxic Bullet|Ecomancy|Basic|3|Yes|Yes|Yes|
+|Tunnel|Ecomancy|Basic+|15|Yes|Yes|Yes|
+|Vanish|Mystomancy|Apprentice|26|Yes|Yes|Yes|
+|Vigor|Lumomancy|Apprentice|17|Yes|Yes|Yes|
+|Wall|Ecomancy|Basic+|11|Yes|Yes|Yes|
+|Water Ball|Hydromancy|Basic|8|Yes|Yes|Yes|
+|Water Blast|Hydromancy|Apprentice|24|Yes|Yes|Yes|
+|Water Ward|Hydromancy|Apprentice|17|Yes|Yes|Yes|
+|Weakening Hex|Fulmamancy|Acolyte|34|Yes|Yes|Yes|
+|Web|Ecomancy|Basic|12|Yes|Yes|Yes|
+|Withering Hex|Fulmamancy|Acolyte|34|Yes|Yes|Yes|
+|Zombie Alliance|Necromancy|Acolyte|44|Yes|Yes|Yes|
 
 
 
