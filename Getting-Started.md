@@ -38,4 +38,4 @@ Tiers directly connect to the player's Level and to the Tome's Required Level. T
 
 ### Explore!
 
-On spawning into the world, you will receive a random Page. After this small gift, you will the choice to explore the world, leveling up and finding structures that house Pages, Tomes, Grimoires and Scrolls, perform rituals that summon Ritual Bosses or magical boats, meet fancy wizards atop their towers or in forests and alot more.
+On spawning into the world, you will receive a random Page. After this small gift, you will the choice to explore the world, leveling up and finding structures that house Pages, Tomes, Grimoires and Scrolls, perform rituals that summon Ritual Bosses or magical boats, meet fancy wizards atop their towers or in forests and alot more!
