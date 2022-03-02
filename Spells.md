@@ -1,4 +1,4 @@
-This is a table displaying all the spells, their elements and other various but necessary information about them.
+This is a table displaying all the spells, their elements and other various but necessary information about them. Clicking the spell shows the spell does and the criteria(if any) for it to be cast.
 ***
 ## Key
 1. **Spell** - The name of the spell
@@ -16,7 +16,7 @@ This is a table displaying all the spells, their elements and other various but 
 
 | Spell | Element | Tier |Type| Level Required |Tradeable?|Scroll?|Loot?|
 |:-----:|:-------:|:----:|:--:|:--------------:|:-------:|:----:|:--:|
-|Absorb |Ecomancy |Basic |Buff|2               |Yes      |Yes   |Yes|
+|[Absorb](https://github.com/Void-Collective/Tomemancy.wiki.git)|Ecomancy |Basic |Buff|2               |Yes      |Yes   |Yes|
 |Acceleration|Mystomancy|Basic|Buff|3|Yes|Yes|Yes|
 |Acid Blast|Ecomancy|Advanced|Projectile|46|Yes|Yes|Yes|
 |Aegis|Mystomancy|Apprentice|Defensive|17|Yes|Yes|Yes|
