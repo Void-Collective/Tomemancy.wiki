@@ -1,6 +1,6 @@
 This is a table displaying all the spells, their elements and other various but necessary information about them.
 ***
-## Key:
+## Key
 1. **Spell** - The name of the spell
 2. **Element** - The elemental category it belongs to
 3. **Tier** - The Tier the spell belongs to
