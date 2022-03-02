@@ -1,4 +1,4 @@
-This is a table displays all spells, their element and other various but necessary information about them.
+This is a table displaying all the spells, their elements and other various but necessary information about them.
 ***
 ## Key:
 1. **Spell** - The name of the spell
