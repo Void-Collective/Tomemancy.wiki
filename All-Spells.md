@@ -15,8 +15,8 @@ This is a table displaying all the spells, their elements and other various but 
 
 
 | Spell | Element | Tier |Type| Level Required |Tradeable?|Scroll?|Loot?|
-|:-----:|:-------:|:----:|:--:|:--------------:|:-------:|:----:|:--:|
-|[Absorb](https://github.com/Void-Collective/Tomemancy.wiki.git)|Ecomancy |Basic |Buff|2               |Yes      |Yes   |Yes|
+|:-----:|:-------:|:----:|:--:|:--------------:|:-------:|:---:|:--:|
+|Absorb|Ecomancy |Basic |Buff|2|Yes|Yes|Yes|
 |Acceleration|Mystomancy|Basic|Buff|3|Yes|Yes|Yes|
 |Acid Blast|Ecomancy|Advanced|Projectile|46|Yes|Yes|Yes|
 |Aegis|Mystomancy|Apprentice|Defensive|17|Yes|Yes|Yes|
