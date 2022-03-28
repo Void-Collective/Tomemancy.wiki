@@ -42,6 +42,7 @@ This is a table displaying all the spells, their elements and other various but 
 |Dispel|Lumomancy|Apprentice|Projectile|18|Yes|Yes|Yes|
 |Displace|Mystomancy|Basic|Alteration|6|Yes|Yes|Yes|
 |Douse|Hydromancy|Basic|Utility|1|Yes|Yes|Yes|
+|Downpour|Hydromancy|Basic|Utility|7|Yes|Yes|Yes|
 |Dragon Fireball|Mystomancy|Advanced|Projectile|55|Yes|Yes|Yes|
 |Druidic Missile|Ecomancy|Basic|Projectile|6|Yes|Yes|Yes|
 |Electric Blitz|Atmomancy|Apprentice|Buff|18|Yes|Yes|Yes|
@@ -59,6 +60,7 @@ This is a table displaying all the spells, their elements and other various but 
 |Foliage Dome|Hydromancy|Basic|Defensive|4|Yes|Yes|Yes|
 |Frost Blast|Hydromancy|Acolyte|Projectile|37|Yes|Yes|Yes|
 |Frost Dome|Hydromancy|Apprentice|Defensive|25|Yes|Yes|Yes|
+|Geyser|Hydromancy|Advanced|Offensive|52|Yes|Yes|Yes|
 |Gigavolt|Atmomancy|Advanced|Projectile|49|Yes|Yes|Yes|
 |Greater Heal|Lumomancy|Acolyte|Utility|36|Yes|Yes|Yes|
 |Ground|Ecomancy|Basic|Buff|2|Yes|Yes|Yes|
